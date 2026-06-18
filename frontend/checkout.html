@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Checkout - ShopSphere</title><link rel="stylesheet" href="/css/style.css"></head>
+<body>
+  <nav id="app-nav" class="navbar"></nav>
+  <main class="section container">
+    <div class="section-head"><h1>Checkout</h1><p class="muted">Shipping, payment, review, and order placement.</p></div>
+    <div class="detail">
+      <form id="checkoutForm" class="card card-body stack">
+        <h2>Shipping Information</h2>
+        <input name="fullName" placeholder="Full Name" required><input name="phone" placeholder="Phone Number" required><input name="email" type="email" placeholder="Email" required>
+        <textarea name="address" placeholder="Address" required></textarea><input name="city" placeholder="City" required><input name="state" placeholder="State" required><input name="country" placeholder="Country" value="India" required><input name="pincode" placeholder="Pincode" required>
+        <h2>Payment Method</h2>
+        <select name="paymentMethod"><option value="COD">Cash On Delivery</option><option value="UPI">UPI</option><option value="Credit Card">Credit Card (Mock)</option><option value="Debit Card">Debit Card (Mock)</option></select>
+        <button class="btn">Place Order</button>
+      </form>
+      <aside class="card card-body"><div id="checkoutSummary"></div><div id="orderResult"></div></aside>
+    </div>
+  </main>
+  <footer id="app-footer"></footer>
+  <script src="/js/api.js"></script><script src="/js/app.js"></script><script src="/js/checkout.js"></script>
+</body>
+</html>
